@@ -1,16 +1,7 @@
 ---
 name: llamaindex-workflows
 description: >-
-  Build event-driven, step-based orchestration with LlamaIndex Workflows in
-  Python — the `Workflow` class, `@step` decorator, `Event`/`StartEvent`/`StopEvent`,
-  the `Context` object, branching, loops, parallel fan-out/fan-in, streaming,
-  human-in-the-loop, retries, and visualization. Use this skill WHENEVER the user
-  is writing or debugging LlamaIndex Workflows code, mentions `@step`, `StartEvent`,
-  `StopEvent`, `ctx.send_event`, `collect_events`, `AgentWorkflow`/`FunctionAgent`
-  orchestration, or wants to structure an agentic/RAG pipeline as an event-driven
-  workflow — even if they just say "build a workflow" in a LlamaIndex context.
-  Covers both the standalone `workflows` package and the legacy
-  `llama_index.core.workflow` import path.
+  LlamaIndex Workflows in Python: Workflow, @step, StartEvent/StopEvent, Context, ctx.send_event, collect_events, fan-out/fan-in, streaming, retries, AgentWorkflow. Use whenever writing or debugging workflow code (workflows package or llama_index.core.workflow).
 ---
 
 # LlamaIndex Workflows

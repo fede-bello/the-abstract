@@ -1,18 +1,7 @@
 ---
 name: llamaindex-framework
 description: >-
-  Build RAG and LLM applications with the LlamaIndex Python framework (v0.10+
-  modular structure). Covers loading data (`SimpleDirectoryReader`), indexing
-  (`VectorStoreIndex`, `Document`/`Node`, `SentenceSplitter`), querying
-  (`as_query_engine`, `as_retriever`, `as_chat_engine`), the global `Settings`
-  object (which replaced `ServiceContext`), persistence (`StorageContext`,
-  `load_index_from_storage`), LLM/embedding config, vector stores (Chroma, etc.),
-  and agents/tools (`FunctionAgent`, `QueryEngineTool`). Use this skill WHENEVER
-  the user is building or debugging anything with LlamaIndex / `llama_index` /
-  `llama-index-core` — RAG over documents, chat over a knowledge base, vector
-  search, query engines, or wiring up an index — even if they just say "build a
-  RAG app with LlamaIndex." For event-driven orchestration use the
-  llamaindex-workflows skill; for hosted parsing/extraction use the llamacloud skill.
+  LlamaIndex Python framework for RAG: SimpleDirectoryReader, VectorStoreIndex, Settings, StorageContext, query/chat engines, retrievers, vector stores, FunctionAgent. Use whenever code touches llama_index or llama-index-core. Workflows: llamaindex-workflows; hosted parsing: llamacloud.
 ---
 
 # LlamaIndex Framework (Python)
