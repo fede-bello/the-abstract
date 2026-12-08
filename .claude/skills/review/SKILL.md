@@ -28,7 +28,7 @@ backend/src/arxiv_digest/
 ├── workflows/        # digest.py — the pipeline: every @step METHOD, in order
 ├── steps/            # one folder per pipeline stage
 │   └── <stage>/      #   step.py (pure async logic fn) + events.py (the stage's event class)
-├── clients/          # llm.py, db.py, arxiv.py, parse.py — external I/O, called BY logic fns
+├── clients/          # llm.py, db.py, arxiv.py, parse.py, email.py, usage.py — external I/O, called BY logic fns
 └── config.py         # Settings: config.toml (non-secret) + env/.env (secrets)
 frontend/             # Vite + React SPA — reads Supabase directly (anon key); no backend server
 ```
