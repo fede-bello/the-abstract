@@ -1,17 +1,7 @@
 ---
 name: llamacloud
 description: >-
-  Use LlamaCloud — the hosted document-AI platform from LlamaIndex — in Python:
-  LlamaParse (parse complex PDFs/DOCX/PPTX/images to clean Markdown/JSON),
-  LlamaExtract (schema-driven structured extraction from invoices, resumes,
-  contracts), and LlamaCloud managed Index/retrieval pipelines. Covers the new
-  `llama-cloud` v2 SDK (`LlamaCloud` client) AND the classic `llama-cloud-services`
-  API (`LlamaParse`, `LlamaExtract`, `LlamaCloudIndex`). Use this skill WHENEVER the
-  user wants to parse/OCR documents for RAG, extract structured data from documents
-  with a schema, build a managed/hosted retrieval index, or mentions LlamaParse,
-  LlamaExtract, LlamaCloudIndex, `LLAMA_CLOUD_API_KEY`, or `result_type="markdown"` —
-  even if they just say "parse this PDF for my RAG pipeline" or "pull fields out of
-  these invoices." For local indexing/RAG use the llamaindex-framework skill.
+  LlamaCloud hosted document AI in Python: LlamaParse (PDF/DOCX to Markdown), LlamaExtract (schema extraction), LlamaCloudIndex; llama-cloud v2 and llama-cloud-services SDKs. Use when parsing/OCR for RAG, extracting fields, or LLAMA_CLOUD_API_KEY appears. Local RAG: llamaindex-framework.
 ---
 
 # LlamaCloud (Python)

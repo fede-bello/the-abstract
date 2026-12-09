@@ -26,7 +26,7 @@ repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
     hooks:
-      # Reinforces /ship's rule: branch off main, never commit straight to it.
+      # Enforces the CLAUDE.md Git rule: branch off main, never commit straight to it.
       - id: no-commit-to-branch
         args: [--branch, main]
       # Public repo — a committed key is leaked the instant it's pushed.
